@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jose Suárez Felipe | Software Engineer</title>
+  <meta name="description" content="Jose Suárez Felipe | Software Engineer specializing in Backend, Full-Stack & Cloud Development. Based in Tenerife, Spain." />
+  <meta property="og:title" content="Jose Suárez Felipe | Software Engineer" />
+  <meta property="og:description" content="Backend, Full-Stack & Cloud Software Engineer. Creator of House of Decks." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%237c3aed'/%3E%3Cstop offset='100%25' stop-color='%2338bdf8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='800' font-size='28'%3EJS%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark">JS</span>
+        <span class="brand-name">Jose Suárez</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#projects" data-i18n="nav.projects">Projects</a>
+        <a href="#experience" data-i18n="nav.experience">Experience</a>
+        <a href="#stack" data-i18n="nav.stack">Tech Stack</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="langToggle" class="icon-btn" type="button" title="Switch language (EN / ES)">ES</button>
+        <button id="themeToggle" class="icon-btn" type="button" title="Toggle theme" aria-label="Toggle theme">☀️</button>
+        <button id="menuToggle" class="icon-btn mobile-only" type="button" aria-label="Open menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero container">
+      <div class="hero-content reveal">
+        <div class="availability-pill">
+          <span class="pulse-dot"></span>
+          <span data-i18n="hero.badge">Open to work · Spain or Remote</span>
+        </div>
+
+        <h1>
+          <span data-i18n="hero.greeting">Hi, I'm</span>
+          <span class="gradient-text">Jose Suárez Felipe</span>
+        </h1>
+
+        <p class="hero-lead" data-i18n="hero.lead">
+          Software Engineer focused on <strong>Backend, Full-Stack &amp; Cloud</strong> systems.
+          I build production web platforms, real-time architectures, and data-driven applications from Tenerife, Spain.
+        </p>
+
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary" data-i18n="hero.ctaProjects">Explore Projects</a>
+          <a href="https://github.com/josesuarezfel?tab=repositories" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" data-i18n="hero.ctaRepos">
+            GitHub Repositories ↗
+          </a>
+          <a href="https://house-of-decks.com" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+            House of Decks ↗
+          </a>
+          <a href="https://www.linkedin.com/in/jose-su%C3%A1rez-b346b9405" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+            LinkedIn
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-code-card reveal" aria-label="Developer profile summary">
+        <div class="code-header">
+          <div class="window-dots">
+            <span class="dot red"></span>
+            <span class="dot amber"></span>
+            <span class="dot green"></span>
+          </div>
+          <span class="code-filename">jose.profile.ts</span>
+        </div>
+        <pre class="code-body"><code><span class="kw">const</span> <span class="var">jose</span> = {
+  <span class="prop">location</span>: <span class="str">"Tenerife, Spain"</span>,
+  <span class="prop">role</span>: <span class="str">"Software Engineer"</span>,
+  <span class="prop">focus</span>: [<span class="str">"Backend"</span>, <span class="str">"Full-Stack"</span>, <span class="str">"Cloud"</span>],
+  <span class="prop">experience</span>: [
+    <span class="str">"Cloud Canary Services"</span>,
+    <span class="str">"Atos Consulting Canarias"</span>
+  ],
+  <span class="prop">education</span>: [
+    <span class="str">"BSc Computer Science · ULL (2026)"</span>,
+    <span class="str">"MSc Cloud Dev &amp; Ops · UE"</span>
+  ],
+  <span class="prop">building</span>: <span class="str">"house-of-decks.com"</span>,
+  <span class="prop">openToWork</span>: <span class="bool">true</span>
+};</code></pre>
+      </div>
+    </section>
+
+    <!-- Featured Projects -->
+    <section id="projects" class="section container">
+      <div class="section-head reveal">
+        <div>
+          <span class="eyebrow" data-i18n="projects.eyebrow">Selected Work</span>
+          <h2 data-i18n="projects.title">Featured Projects</h2>
+        </div>
+        <a href="https://github.com/josesuarezfel?tab=repositories" target="_blank" rel="noopener noreferrer" class="link-arrow" data-i18n="projects.allGithub">
+          View all on GitHub →
+        </a>
+      </div>
+
+      <!-- Flagship Spotlight Cards -->
+      <div class="spotlight-grid">
+        <article class="spotlight-card reveal">
+          <div class="card-top">
+            <span class="tag tag-live" data-i18n="projects.liveBadge">Live in Production</span>
+            <a href="https://house-of-decks.com" target="_blank" rel="noopener noreferrer" class="external-link">house-of-decks.com ↗</a>
+          </div>
+          <h3>House of Decks</h3>
+          <p data-i18n="projects.hodDesc">
+            Real-time multiplayer card game platform with <strong>10 playable games</strong> running in production on a self-managed Linux VPS.
+          </p>
+          <ul class="feature-list">
+            <li data-i18n="projects.hodF1">Server-authoritative gameplay over WebSockets (Socket.io)</li>
+            <li data-i18n="projects.hodF2">Shared game engine with turns, AI bots &amp; versioned migrations</li>
+            <li data-i18n="projects.hodF3">Custom OAuth 2.0 authentication and password recovery</li>
+            <li data-i18n="projects.hodF4">Containerized with Docker &amp; automated CI/CD via GitHub Actions</li>
+          </ul>
+          <div class="tech-pills">
+            <span>Node.js</span>
+            <span>Socket.io</span>
+            <span>React</span>
+            <span>Docker</span>
+            <span>GitHub Actions</span>
+          </div>
+        </article>
+
+        <article class="spotlight-card reveal">
+          <div class="card-top">
+            <span class="tag tag-accent" data-i18n="projects.thesisBadge">BSc Thesis · 8.8 / 10</span>
+            <a href="https://github.com/josesuarezfel/surgical-waitlist-dashboard" target="_blank" rel="noopener noreferrer" class="external-link">GitHub ↗</a>
+          </div>
+          <h3>Surgical Waitlist Dashboard</h3>
+          <p data-i18n="projects.swdDesc">
+            Clinical operations KPI dashboard designed to monitor, analyze, and prioritize hospital surgical waiting lists.
+          </p>
+          <ul class="feature-list">
+            <li data-i18n="projects.swdF1">Interactive clinical KPIs &amp; priority scoring views</li>
+            <li data-i18n="projects.swdF2">Realistic synthetic hospital datasets generated with the OpenAI API</li>
+            <li data-i18n="projects.swdF3">Structured around real ICD-10-ES diagnosis &amp; procedure codes</li>
+          </ul>
+          <div class="tech-pills">
+            <span>Python</span>
+            <span>Streamlit</span>
+            <span>OpenAI API</span>
+            <span>ICD-10-ES</span>
+          </div>
+        </article>
+      </div>
+
+      <!-- More GitHub Repositories -->
+      <div class="subsection-head reveal">
+        <h3 data-i18n="projects.moreTitle">More Open-Source &amp; Academic Projects</h3>
+        <div class="filter-bar" id="projectFilters">
+          <button class="filter-btn active" data-filter="all" type="button" data-i18n="projects.filterAll">All</button>
+          <button class="filter-btn" data-filter="python" type="button">Python</button>
+          <button class="filter-btn" data-filter="systems" type="button" data-i18n="projects.filterSystems">Apps &amp; Platforms</button>
+        </div>
+      </div>
+
+      <div id="repoGrid" class="repo-grid"></div>
+    </section>
+
+    <!-- Experience & Education -->
+    <section id="experience" class="section container">
+      <div class="section-head reveal">
+        <div>
+          <span class="eyebrow" data-i18n="exp.eyebrow">Background</span>
+          <h2 data-i18n="exp.title">Experience &amp; Education</h2>
+        </div>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-marker"></div>
+          <div class="timeline-card">
+            <div class="timeline-meta">
+              <span class="timeline-date" data-i18n="exp.ccsDate">Oct 2026 - Present</span>
+              <span class="timeline-type work" data-i18n="exp.typeWork">Experience</span>
+            </div>
+            <h3 data-i18n="exp.ccsTitle">Cloud &amp; Azure Engineer</h3>
+            <p class="timeline-org">Cloud Canary Services</p>
+            <p class="timeline-desc" data-i18n="exp.ccsDesc">
+              Working across the Microsoft Azure ecosystem: managing identities, devices, and tenants with Microsoft Entra ID, Microsoft Intune, and the Admin Center, while building serverless automations (Azure Functions, Power Automate) and internal apps and tools for the Operations team.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-marker"></div>
+          <div class="timeline-card">
+            <div class="timeline-meta">
+              <span class="timeline-date" data-i18n="exp.mscDate">In Progress</span>
+              <span class="timeline-type" data-i18n="exp.typeEdu">Education</span>
+            </div>
+            <h3 data-i18n="exp.mscTitle">MSc in Cloud Development &amp; Operations</h3>
+            <p class="timeline-org">Universidad Europea</p>
+            <p class="timeline-desc" data-i18n="exp.mscDesc">
+              Focused on cloud reference architectures (DNS, CDN, load balancing, caching, async queues), Infrastructure as Code (IaC), Multi-AZ high availability, CI/CD &amp; progressive delivery (Blue-Green, Canary), FinOps, Cloud Governance, DORA/CALMS, and Agile (Scrum, Kanban, Lean).
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-marker"></div>
+          <div class="timeline-card">
+            <div class="timeline-meta">
+              <span class="timeline-date" data-i18n="exp.atosDate">Internship</span>
+              <span class="timeline-type work" data-i18n="exp.typeWork">Experience</span>
+            </div>
+            <h3 data-i18n="exp.atosTitle">Software Engineering Intern</h3>
+            <p class="timeline-org">Atos Consulting Canarias</p>
+            <p class="timeline-desc" data-i18n="exp.atosDesc">
+              Contributed to enterprise software development in a professional consulting environment, applying backend and full-stack engineering workflows.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-marker"></div>
+          <div class="timeline-card">
+            <div class="timeline-meta">
+              <span class="timeline-date">2026</span>
+              <span class="timeline-type" data-i18n="exp.typeEdu">Education</span>
+            </div>
+            <h3 data-i18n="exp.bscTitle">BSc in Computer Science Engineering</h3>
+            <p class="timeline-org">Universidad de La Laguna (ULL)</p>
+            <p class="timeline-desc" data-i18n="exp.bscDesc">
+              Solid foundation in algorithms, software architecture, databases, and distributed systems. Final thesis graded 8.8/10.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tech Stack -->
+    <section id="stack" class="section container">
+      <div class="section-head reveal">
+        <div>
+          <span class="eyebrow" data-i18n="stack.eyebrow">Capabilities</span>
+          <h2 data-i18n="stack.title">Tech Stack</h2>
+        </div>
+      </div>
+
+      <div class="stack-grid">
+        <div class="stack-card reveal">
+          <h3 data-i18n="stack.backend">Backend &amp; Languages</h3>
+          <div class="tech-pills">
+            <span>Java</span>
+            <span>Spring Boot</span>
+            <span>Node.js</span>
+            <span>Express</span>
+            <span>TypeScript</span>
+            <span>JavaScript</span>
+            <span>Python</span>
+            <span>C++</span>
+            <span>Socket.io</span>
+          </div>
+        </div>
+
+        <div class="stack-card reveal">
+          <h3 data-i18n="stack.frontend">Frontend</h3>
+          <div class="tech-pills">
+            <span>React</span>
+            <span>Angular</span>
+            <span>Vite</span>
+            <span>Tailwind CSS</span>
+            <span>HTML5 / CSS3</span>
+          </div>
+        </div>
+
+        <div class="stack-card reveal">
+          <h3 data-i18n="stack.data">Databases &amp; Data</h3>
+          <div class="tech-pills">
+            <span>MySQL</span>
+            <span>MongoDB</span>
+            <span>SQLite</span>
+            <span>Streamlit</span>
+            <span>OpenAI API</span>
+          </div>
+        </div>
+
+        <div class="stack-card stack-card-wide reveal">
+          <h3 data-i18n="stack.cloud">Cloud &amp; DevOps</h3>
+          <div class="tech-pills">
+            <span>Microsoft Azure</span>
+            <span>Azure Functions</span>
+            <span>Power Automate</span>
+            <span>Microsoft Entra ID</span>
+            <span>Microsoft Intune</span>
+            <span>Admin Center</span>
+            <span>Terraform</span>
+            <span>Docker</span>
+            <span>GitHub Actions</span>
+            <span>CI/CD Pipelines</span>
+            <span>Linux VPS</span>
+            <span>Cloudflare</span>
+            <span>Git</span>
+            <span>Infrastructure as Code (IaC)</span>
+            <span>Blue-Green &amp; Canary Deploys</span>
+            <span>CDN &amp; Load Balancing</span>
+            <span>Async Queues &amp; Caching</span>
+            <span>Multi-AZ &amp; SLA Design</span>
+            <span>FinOps &amp; Cloud TCO</span>
+            <span>Cloud Governance</span>
+            <span>DORA Metrics &amp; CALMS</span>
+            <span>Scrum / Kanban / Lean</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section container">
+      <div class="contact-card reveal">
+        <span class="eyebrow" data-i18n="contact.eyebrow">Get in Touch</span>
+        <h2 data-i18n="contact.title">Let's build something great together</h2>
+        <p class="contact-lead" data-i18n="contact.lead">
+          I'm actively looking for <strong>Junior Backend, Full-Stack, or Cloud / DevOps</strong> opportunities, in Spain or remote.
+        </p>
+        <div class="contact-actions">
+          <a href="https://www.linkedin.com/in/jose-su%C3%A1rez-b346b9405" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            LinkedIn ↗
+          </a>
+          <a href="https://github.com/josesuarezfel?tab=repositories" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" data-i18n="contact.repos">
+            GitHub Repositories ↗
+          </a>
+          <a href="https://house-of-decks.com" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+            House of Decks ↗
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <p>© <span id="year"></span> Jose Suárez Felipe · <span data-i18n="footer.made">Made in Tenerife, Canary Islands</span></p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
