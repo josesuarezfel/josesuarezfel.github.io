@@ -25,6 +25,13 @@
       "projects.hodF2": "Node.js & Express backend with shared game engine, bots & versioned migrations",
       "projects.hodF3": "Responsive bilingual React + TypeScript frontend & custom OAuth / session auth",
       "projects.hodF4": "Containerized with Docker & automated CI/CD on a self-managed Linux VPS",
+      "projects.cpBadge": "Cloud & DevOps Flagship",
+      "projects.cpDesc":
+        "Multi-cloud (Azure + AWS) <strong>Governance, FinOps &amp; Terraform Drift</strong> control plane with JWT/RBAC, Teams/Slack webhook alerts, Prometheus/Grafana observability, and 43 automated tests.",
+      "projects.cpF1": "Pluggable Azure & AWS connectors + 7 Policy-as-Code compliance rules",
+      "projects.cpF2": "FinOps Z-score anomaly detection, right-sizing & CSV/HTML executive reports",
+      "projects.cpF3": "Reusable Azure Container Apps + AWS ECS Fargate Terraform modules (dev/prod)",
+      "projects.cpF4": "Kubernetes HPA, Checkov IaC security CI, OpenAPI 3.1 spec & 5 ADRs",
       "projects.thesisBadge": "BSc Thesis · 8.8 / 10",
       "projects.swdDesc":
         "Clinical operations KPI dashboard designed to monitor, analyze, and prioritize hospital surgical waiting lists.",
@@ -90,6 +97,13 @@
       "projects.hodF2": "Backend en Node.js y Express con motor de juego compartido, bots y migraciones versionadas",
       "projects.hodF3": "Frontend responsive y bilingüe en React + TypeScript y autenticación propia (OAuth y sesiones)",
       "projects.hodF4": "Despliegue con Docker e integración continua en un VPS Linux propio",
+      "projects.cpBadge": "Proyecto Cloud y DevOps",
+      "projects.cpDesc":
+        "Plataforma multi-cloud (Azure + AWS) de <strong>Gobernanza, FinOps y Drift de Terraform</strong> con JWT/RBAC, alertas webhook (Teams/Slack), observabilidad Prometheus/Grafana y 43 tests automatizados.",
+      "projects.cpF1": "Conectores enchufables Azure y AWS + 7 reglas Policy-as-Code de cumplimiento",
+      "projects.cpF2": "Detección de anomalías FinOps (Z-score), right-sizing y reportes CSV/HTML",
+      "projects.cpF3": "Módulos Terraform reutilizables para Azure Container Apps y AWS ECS Fargate (dev/prod)",
+      "projects.cpF4": "Kubernetes HPA, Checkov IaC security CI, especificación OpenAPI 3.1 y 5 ADRs",
       "projects.thesisBadge": "TFG · 8.8 / 10",
       "projects.swdDesc":
         "Dashboard de KPIs clínicos para monitorizar, analizar y priorizar listas de espera quirúrgicas hospitalarias.",
@@ -203,7 +217,7 @@
     },
   ];
 
-  const SKIP_REPOS = new Set(["josesuarezfel", "josesuarezfel.github.io", "surgical-waitlist-dashboard"]);
+  const SKIP_REPOS = new Set(["josesuarezfel", "josesuarezfel.github.io", "surgical-waitlist-dashboard", "cloudpulse-platform"]);
   let repos = [...FALLBACK_REPOS];
   let activeFilter = "all";
   let currentLang = localStorage.getItem("portfolio_lang") || "en";
