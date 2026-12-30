@@ -12,7 +12,7 @@
       "hero.badge": "Open to work · Spain or Remote",
       "hero.greeting": "Hi, I'm",
       "hero.lead":
-        'Software Engineer focused on <strong>Backend, Full-Stack &amp; Cloud</strong> systems. I build production web platforms, real-time architectures, and data-driven applications from Tenerife, Spain.',
+        'Computer Engineer focused on <strong>Full-Stack (Java, Spring Boot, Angular, React) &amp; Cloud</strong> development. Based in Las Palmas de Gran Canaria, Spain, studying an MSc in Cloud Development &amp; Operations, interning at Cloud Canary Services, and maintaining <strong>House of Decks</strong> in production.',
       "hero.ctaProjects": "Explore Projects",
       "hero.ctaRepos": "GitHub Repositories ↗",
       "projects.eyebrow": "Selected Work",
@@ -22,9 +22,9 @@
       "projects.hodDesc":
         "Real-time multiplayer card game platform with <strong>10 playable games</strong> running in production on a self-managed Linux VPS.",
       "projects.hodF1": "Server-authoritative gameplay over WebSockets (Socket.io)",
-      "projects.hodF2": "Shared game engine with turns, AI bots & versioned migrations",
-      "projects.hodF3": "Custom OAuth 2.0 authentication and password recovery",
-      "projects.hodF4": "Containerized with Docker & automated CI/CD via GitHub Actions",
+      "projects.hodF2": "Node.js & Express backend with shared game engine, bots & versioned migrations",
+      "projects.hodF3": "Responsive bilingual React + TypeScript frontend & custom OAuth / session auth",
+      "projects.hodF4": "Containerized with Docker & automated CI/CD on a self-managed Linux VPS",
       "projects.thesisBadge": "BSc Thesis · 8.8 / 10",
       "projects.swdDesc":
         "Clinical operations KPI dashboard designed to monitor, analyze, and prioritize hospital surgical waiting lists.",
@@ -37,34 +37,37 @@
       "exp.eyebrow": "Background",
       "exp.title": "Experience & Education",
       "exp.ccsDate": "Oct 2026 - Present",
-      "exp.ccsTitle": "Cloud & Azure Engineer",
+      "exp.ccsTitle": "Cloud Development & Operations Intern",
       "exp.ccsDesc":
         "Working across the Microsoft Azure ecosystem: managing identities, devices, and tenants with Microsoft Entra ID, Microsoft Intune, and the Admin Center, while building serverless automations (Azure Functions, Power Automate) and internal apps and tools for the Operations team.",
-      "exp.mscDate": "In Progress",
+      "exp.mscDate": "2026 - Present",
       "exp.typeEdu": "Education",
       "exp.typeWork": "Experience",
       "exp.mscTitle": "MSc in Cloud Development & Operations",
       "exp.mscDesc":
-        "Focused on cloud reference architectures (DNS, CDN, load balancing, caching, async queues), Infrastructure as Code (IaC), Multi-AZ high availability, CI/CD & progressive delivery (Blue-Green, Canary), FinOps, Cloud Governance, DORA/CALMS, and Agile (Scrum, Kanban, Lean).",
-      "exp.atosDate": "Internship",
+        "Focused on cloud reference architectures (DNS, CDN, load balancing, caching, async queues), Infrastructure as Code (IaC & Terraform), Multi-AZ high availability, CI/CD & progressive delivery (Blue-Green, Canary), FinOps, Cloud Governance, DORA/CALMS, and Agile (Scrum, Kanban, Lean).",
+      "exp.atosDate": "2026 · Tenerife",
       "exp.atosTitle": "Software Engineering Intern",
       "exp.atosDesc":
-        "Contributed to enterprise software development in a professional consulting environment, applying backend and full-stack engineering workflows.",
-      "exp.bscTitle": "BSc in Computer Science Engineering",
+        "Built RESTful APIs with Spring Boot, Spring Data, and Hibernate over JPA with JWT authentication and authorization. Worked on relational persistence (MySQL, H2), Angular components, Docker deployments, and Git team workflows.",
+      "exp.bscTitle": "BSc in Computer Engineering",
       "exp.bscDesc":
         "Solid foundation in algorithms, software architecture, databases, and distributed systems. Final thesis graded 8.8/10.",
       "stack.eyebrow": "Capabilities",
       "stack.title": "Tech Stack",
-      "stack.backend": "Backend & Languages",
+      "stack.backend": "Backend & Architecture",
       "stack.frontend": "Frontend",
-      "stack.data": "Databases & Data",
+      "stack.data": "Databases & Languages",
       "stack.cloud": "Cloud & DevOps",
+      "stack.langEs": "Spanish (Native)",
+      "stack.langEn": "English C1 (Cambridge B2 Grade A)",
       "contact.eyebrow": "Get in Touch",
       "contact.title": "Let's build something great together",
       "contact.lead":
         'I\'m actively looking for <strong>Junior Backend, Full-Stack, or Cloud / DevOps</strong> opportunities, in Spain or remote.',
+      "contact.email": "josesuarezfel04@gmail.com",
       "contact.repos": "GitHub Repositories ↗",
-      "footer.made": "Made in Tenerife, Canary Islands",
+      "footer.made": "Las Palmas de Gran Canaria, Canary Islands",
     },
     es: {
       "nav.projects": "Proyectos",
@@ -74,7 +77,7 @@
       "hero.badge": "Disponible · España o Remoto",
       "hero.greeting": "Hola, soy",
       "hero.lead":
-        'Ingeniero de Software enfocado en <strong>Backend, Full-Stack y Cloud</strong>. Desarrollo plataformas web en producción, arquitecturas en tiempo real y aplicaciones basadas en datos desde Tenerife, España.',
+        'Ingeniero Informático centrado en desarrollo <strong>Full-Stack (Java, Spring Boot, Angular, React) y Cloud</strong>. Desde Las Palmas de Gran Canaria, España, cursando el Máster en Desarrollo y Operaciones en la Nube, en prácticas en Cloud Canary Services y manteniendo <strong>House of Decks</strong> en producción.',
       "hero.ctaProjects": "Ver Proyectos",
       "hero.ctaRepos": "Repositorios en GitHub ↗",
       "projects.eyebrow": "Trabajo Destacado",
@@ -84,9 +87,9 @@
       "projects.hodDesc":
         "Plataforma multijugador de juegos de cartas en tiempo real con <strong>10 juegos</strong> desplegada en un VPS Linux propio.",
       "projects.hodF1": "Lógica autoritativa en servidor sobre WebSockets (Socket.io)",
-      "projects.hodF2": "Motor compartido con turnos, bots IA y migraciones versionadas",
-      "projects.hodF3": "Autenticación propia con OAuth 2.0 y recuperación de contraseña",
-      "projects.hodF4": "Contenerizado con Docker y CI/CD automatizado con GitHub Actions",
+      "projects.hodF2": "Backend en Node.js y Express con motor de juego compartido, bots y migraciones versionadas",
+      "projects.hodF3": "Frontend responsive y bilingüe en React + TypeScript y autenticación propia (OAuth y sesiones)",
+      "projects.hodF4": "Despliegue con Docker e integración continua en un VPS Linux propio",
       "projects.thesisBadge": "TFG · 8.8 / 10",
       "projects.swdDesc":
         "Dashboard de KPIs clínicos para monitorizar, analizar y priorizar listas de espera quirúrgicas hospitalarias.",
@@ -99,34 +102,37 @@
       "exp.eyebrow": "Trayectoria",
       "exp.title": "Experiencia y Formación",
       "exp.ccsDate": "Oct 2026 - Actualidad",
-      "exp.ccsTitle": "Ingeniero Cloud y Azure",
+      "exp.ccsTitle": "Prácticas en Desarrollo y Operaciones Cloud",
       "exp.ccsDesc":
         "Trabajo en el ecosistema Microsoft Azure: gestión de identidades, dispositivos y tenants con Microsoft Entra ID, Microsoft Intune y el Centro de Administración, además de automatizaciones serverless (Azure Functions, Power Automate) y desarrollo de aplicaciones y soluciones internas para el equipo de Operaciones.",
-      "exp.mscDate": "En curso",
+      "exp.mscDate": "2026 - Actualidad",
       "exp.typeEdu": "Formación",
       "exp.typeWork": "Experiencia",
-      "exp.mscTitle": "Máster en Desarrollo y Operaciones Cloud",
+      "exp.mscTitle": "Máster en Desarrollo y Operaciones en la Nube",
       "exp.mscDesc":
-        "Enfocado en arquitecturas cloud de referencia (DNS, CDN, balanceo de carga, caché, colas asíncronas), Infraestructura como Código (IaC), alta disponibilidad Multi-AZ, CI/CD y despliegue progresivo (Blue-Green, Canary), FinOps, Gobernanza Cloud, DORA/CALMS y metodologías ágiles (Scrum, Kanban, Lean).",
-      "exp.atosDate": "Prácticas",
-      "exp.atosTitle": "Becario de Ingeniería de Software",
+        "Enfocado en arquitecturas cloud de referencia (DNS, CDN, balanceo de carga, caché, colas asíncronas), Infraestructura como Código (IaC y Terraform), alta disponibilidad Multi-AZ, CI/CD y despliegue progresivo (Blue-Green, Canary), FinOps, Gobernanza Cloud, DORA/CALMS y metodologías ágiles (Scrum, Kanban, Lean).",
+      "exp.atosDate": "2026 · Tenerife",
+      "exp.atosTitle": "Prácticas de Ingeniería de Software",
       "exp.atosDesc":
-        "Participación en desarrollo de software empresarial en un entorno profesional de consultoría aplicando flujos backend y full-stack.",
+        "Desarrollo de APIs RESTful con Spring Boot, Spring Data e Hibernate sobre JPA, con autenticación y autorización mediante JWT. Persistencia relacional (MySQL y H2), componentes en Angular, despliegues con Docker y control de versiones con Git en equipo.",
       "exp.bscTitle": "Grado en Ingeniería Informática",
       "exp.bscDesc":
         "Base sólida en algoritmos, arquitectura de software, bases de datos y sistemas distribuidos. TFG calificado con 8.8/10.",
       "stack.eyebrow": "Habilidades",
       "stack.title": "Stack Tecnológico",
-      "stack.backend": "Backend y Lenguajes",
+      "stack.backend": "Backend y Arquitectura",
       "stack.frontend": "Frontend",
-      "stack.data": "Bases de Datos y Datos",
+      "stack.data": "Bases de Datos e Idiomas",
       "stack.cloud": "Cloud y DevOps",
+      "stack.langEs": "Español (Nativo)",
+      "stack.langEn": "Inglés C1 (Cambridge B2 Grado A)",
       "contact.eyebrow": "Contacto",
       "contact.title": "Construyamos algo grande juntos",
       "contact.lead":
         'Busco activamente oportunidades como <strong>Junior Backend, Full-Stack o Cloud / DevOps</strong>, en España o en remoto.',
+      "contact.email": "josesuarezfel04@gmail.com",
       "contact.repos": "Repositorios en GitHub ↗",
-      "footer.made": "Hecho en Tenerife, Islas Canarias",
+      "footer.made": "Las Palmas de Gran Canaria, Islas Canarias",
     },
   };
 
@@ -179,7 +185,7 @@
     },
   ];
 
-  const SKIP_REPOS = new Set(["josesuarezfel", "surgical-waitlist-dashboard"]);
+  const SKIP_REPOS = new Set(["josesuarezfel", "josesuarezfel.github.io", "surgical-waitlist-dashboard"]);
   let repos = [...FALLBACK_REPOS];
   let activeFilter = "all";
   let currentLang = localStorage.getItem("portfolio_lang") || "en";
