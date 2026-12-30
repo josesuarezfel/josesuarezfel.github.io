@@ -139,6 +139,15 @@
   // Curated fallback metadata for Jose's public repositories (enriched live from GitHub API)
   const FALLBACK_REPOS = [
     {
+      name: "cloudpulse-platform",
+      title: "CloudPulse Platform",
+      description:
+        "Multi-cloud Governance, FinOps anomaly detection, Terraform drift analyzer & Multi-AZ SLA platform with Azure/AWS IaC, K8s & Prometheus.",
+      language: "Python / Terraform",
+      category: "python",
+      url: "https://github.com/josesuarezfel/cloudpulse-platform",
+    },
+    {
       name: "azure-terraform-ops-automation",
       title: "Azure Terraform Ops Automation",
       description:
