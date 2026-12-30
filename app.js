@@ -139,6 +139,15 @@
   // Curated fallback metadata for Jose's public repositories (enriched live from GitHub API)
   const FALLBACK_REPOS = [
     {
+      name: "azure-terraform-ops-automation",
+      title: "Azure Terraform Ops Automation",
+      description:
+        "Reusable Terraform modules (dev/prod), GitHub Actions OIDC CI/CD, and serverless Python Azure Functions for FinOps & cloud compliance.",
+      language: "Terraform / Python",
+      category: "python",
+      url: "https://github.com/josesuarezfel/azure-terraform-ops-automation",
+    },
+    {
       name: "cuaderno-del-profesor",
       title: "Cuaderno del Profesor",
       description:
